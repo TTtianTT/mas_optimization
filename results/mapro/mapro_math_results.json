@@ -1,0 +1,36 @@
+{
+  "method": "MAPRO",
+  "benchmark": "math",
+  "test_accuracy": 0.0,
+  "test_correct": 0,
+  "test_total": 3,
+  "best_val_accuracy": 0.0,
+  "optimization_trajectory": [
+    {
+      "iteration": 1,
+      "val_accuracy": 0.0,
+      "assignment": {
+        "0": 0,
+        "1": 1,
+        "2": 0
+      }
+    },
+    {
+      "iteration": 2,
+      "val_accuracy": 0.0,
+      "assignment": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      }
+    }
+  ],
+  "num_iterations": 2,
+  "llm_stats": {
+    "total_calls": 148,
+    "total_prompt_tokens": 36749,
+    "total_completion_tokens": 17577,
+    "total_tokens": 54326
+  },
+  "elapsed_seconds": 388.0041289329529
+}
