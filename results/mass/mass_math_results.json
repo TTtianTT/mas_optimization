@@ -1,0 +1,43 @@
+{
+  "method": "MASS",
+  "benchmark": "math",
+  "test_accuracy": 0.0,
+  "test_correct": 0,
+  "test_total": 3,
+  "best_topology": [
+    "reflect"
+  ],
+  "topology_params": {
+    "reflect": {
+      "n_rounds": 3
+    }
+  },
+  "optimization_log": [
+    {
+      "stage": "1a_predictor",
+      "score": 1.0
+    },
+    {
+      "stage": "1b_blocks",
+      "scores": {
+        "reflect": 1.0,
+        "debate": 1.0,
+        "aggregate": 0.0
+      }
+    },
+    {
+      "stage": "2_topology",
+      "best_blocks": [
+        "reflect"
+      ],
+      "score": 0.6666666666666666
+    }
+  ],
+  "llm_stats": {
+    "total_calls": 212,
+    "total_prompt_tokens": 223382,
+    "total_completion_tokens": 83908,
+    "total_tokens": 307290
+  },
+  "elapsed_seconds": 1342.5520944595337
+}
